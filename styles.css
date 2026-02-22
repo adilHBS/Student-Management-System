@@ -1,0 +1,120 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.form-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-btn {
+    background: #3b82f6;
+    color: white;
+    margin-top: 10px;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+}
+
+.green { background: #22c55e; }
+.blue { background: #3b82f6; }
+.yellow { background: #f59e0b; }
+.red { background: #ef4444; }
+
+@media(max-width: 600px) {
+    .form-group {
+        flex-direction: column;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        background: #fafafa;
+        padding: 10px;
+        border-radius: 6px;
+    }
+
+    td {
+        text-align: right;
+        position: relative;
+        padding-left: 50%;
+    }
+
+    td::before {
+        position: absolute;
+        left: 10px;
+        text-align: left;
+        font-weight: bold;
+    }
+
+    td:nth-of-type(1)::before { content: "Name"; }
+    td:nth-of-type(2)::before { content: "Age"; }
+    td:nth-of-type(3)::before { content: "Marks"; }
+    td:nth-of-type(4)::before { content: "Result"; }
+    td:nth-of-type(5)::before { content: "Action"; }
+}
